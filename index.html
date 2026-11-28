@@ -1,378 +1,381 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Bee | Esports Producer & Observer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="header-effects.css">
-    <link rel="stylesheet" href="navbar.css">
-    <link rel="stylesheet" href="animations.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daniel Bee | Esports Producer &amp; Observer</title>
+    <meta name="description" content="Daniel Bee is an esports producer and observer working on Valorant, Overwatch, Rocket League, League of Legends and more. Remote, based in the UK.">
+    <meta name="theme-color" content="#07090c">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://danjbee.xyz/">
+    <meta property="og:title" content="Daniel Bee | Esports Producer &amp; Observer">
+    <meta property="og:description" content="Esports producer and observer. Valorant, Overwatch, Rocket League, League of Legends and more.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307090c'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23c4ff4d'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">Daniel Bee</div>
-            <ul class="nav-links">
-                <li><a href="#expertise">Expertise</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <div class="floating-shape shape-1"></div>
-        <div class="floating-shape shape-2"></div>
-        <div class="floating-shape shape-3"></div>
-        <div class="container">
-            <div class="header-content">
-                <h1>Daniel Bee | Esports Producer & Observer</h1>
-                <p>Crafting immersive viewing experiences for competitive gaming</p>
-                <div class="header-buttons">
-                    <a href="#portfolio" class="btn">View My Work</a>
-                    <a href="#contact" class="btn">Get in Touch</a>
-                </div>
-            </div>
+    <!-- Icon sprite: referenced below with <use href="#i-…"> -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+        <symbol id="i-video" viewBox="0 0 24 24"><path d="m22 8-6 4 6 4V8Z"/><rect width="14" height="12" x="2" y="6" rx="2"/></symbol>
+        <symbol id="i-film" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18M17 3v18M3 7.5h4M3 12h18M3 16.5h4M17 7.5h4M17 16.5h4"/></symbol>
+        <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+        <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
+        <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.1 14.1 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></symbol>
+    </svg>
+
+    <header class="site-nav" data-nav>
+        <div class="container nav-inner">
+            <a class="brand" href="#top"><span class="tally-dot" aria-hidden="true"></span>Daniel Bee</a>
+            <nav aria-label="Main">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#on-air">On air</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#toolkit">Toolkit</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+                <span></span><span></span>
+            </button>
         </div>
     </header>
 
-    <section id="expertise" class="expertise-section">
-        <div class="container">
-            <h2>Expertise</h2>
-            <p class="section-intro">Delivering exceptional broadcast quality and viewer engagement</p>
-            
-            <div class="expertise-grid">
-                <div class="expertise-card">
-                    <div class="expertise-icon">
-                        <i class="fas fa-camera"></i>
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="hero-status">
+                        <span class="live-pill"><span class="tally-dot" aria-hidden="true"></span>On air</span>
+                        <span class="timecode" data-timecode aria-hidden="true">00:00:00:00</span>
+                    </p>
+                    <h1>
+                        <span class="hero-name">Daniel Bee</span>
+                        <span class="hero-role">Esports Producer &amp; Observer</span>
+                    </h1>
+                    <p class="hero-lede">I produce and observe esports broadcasts, from weekly league nights to one-off tournaments. I work remotely from the UK.</p>
+                    <div class="hero-actions">
+                        <a href="#experience" class="btn btn-primary">See my work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a href="#contact" class="btn btn-ghost">Get in touch</a>
                     </div>
-                    <h3>Dynamic Framing</h3>
-                    <p>Strategic camera work to capture the most impactful moments and showcase player skills</p>
+                    <dl class="hero-stats">
+                        <div><dt>Games</dt><dd data-stat="games">7</dd></div>
+                        <div><dt>Productions</dt><dd data-stat="productions">21</dd></div>
+                        <div><dt>Regular shows</dt><dd data-stat="regular">2</dd></div>
+                    </dl>
                 </div>
-                
-                <div class="expertise-card">
-                    <div class="expertise-icon">
-                        <i class="fas fa-film"></i>
-                    </div>
-                    <h3>Narrative Pacing</h3>
-                    <p>Crafting visual storytelling that builds tension and highlights key competitive moments</p>
-                </div>
-                
-                <div class="expertise-card">
-                    <div class="expertise-icon">
-                        <i class="fas fa-sliders-h"></i>
-                    </div>
-                    <h3>Production Oversight</h3>
-                    <p>Coordinating all technical aspects to ensure seamless broadcast quality from start to finish</p>
-                </div>
-                
-                <div class="expertise-card">
-                    <div class="expertise-icon">
-                        <i class="fas fa-headset"></i>
-                    </div>
-                    <h3>Competitive Insight</h3>
-                    <p>In-depth understanding of gameplay mechanics and strategies across multiple esports titles</p>
+
+                <div class="multiview" aria-hidden="true">
+                    <div class="mv-tile mv-pgm" data-game="valorant"><span class="mv-label">PGM</span><span class="mv-feed">Valorant</span></div>
+                    <div class="mv-tile mv-pvw" data-game="overwatch"><span class="mv-label">PVW</span><span class="mv-feed">Overwatch</span></div>
+                    <div class="mv-tile mv-src" data-game="rocket-league"><span class="mv-label">Replay</span><span class="mv-feed">Rocket League</span></div>
+                    <div class="mv-tile mv-src" data-game="league-of-legends"><span class="mv-label">Obs 2</span><span class="mv-feed">League of Legends</span></div>
+                    <div class="mv-meters"><span></span><span></span><span></span><span></span></div>
+                    <div class="mv-bar"><span>Multiview</span><span class="mv-rec"><span class="tally-dot"></span>Rec</span></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="portfolio" class="portfolio-section">
-        <div class="container">
-            <h2>Featured Work</h2>
-            <p class="section-intro">Major tournaments and events where I've provided production and observing services</p>
-            
-            <div class="portfolio-grid">
-                <!-- Rainbow Six Siege Projects -->
-                <div class="portfolio-item rainbow-six featured">
-                    <div class="portfolio-content">
-                        <h3>ELC Series 6 &amp; 7</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Rainbow Six Siege</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed league broadcasts across ELC Series 6 and 7.</p>
-                    </div>
-                </div>
+        <section class="section" id="on-air">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">01 / On air</p>
+                    <h2>Regular shows</h2>
+                    <p class="section-lede">The two organisations I work with on a regular schedule.</p>
+                </header>
 
-                <!-- Marvel Rivals Projects -->
-                <div class="portfolio-item marvel-rivals">
-                    <div class="portfolio-content">
-                        <h3>TVO: Vanguardian</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Marvel Rivals</span>
-                            <span class="year-tag">2025</span>
+                <div class="on-air-grid">
+                    <article class="show-card reveal" data-game="overwatch">
+                        <div class="show-top">
+                            <span class="live-pill"><span class="tally-dot" aria-hidden="true"></span>Weekly</span>
+                            <span>Since 2025</span>
                         </div>
-                        <p>Professional observing and production services for the premier Vanguardian League competition.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item marvel-rivals">
-                    <div class="portfolio-content">
-                        <h3>Rivals Ascension</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Marvel Rivals</span>
-                            <span class="year-tag">2025</span>
+                        <h3>Elemental</h3>
+                        <p class="show-role">EU production manager</p>
+                        <p class="show-desc">Every week I produce and observe Elemental's Overwatch matches on FACEIT.</p>
+                        <ul class="tags">
+                            <li class="tag tag-game">Overwatch</li>
+                            <li class="tag">Producer</li>
+                            <li class="tag">Observer</li>
+                        </ul>
+                    </article>
+
+                    <article class="show-card reveal" data-game="valorant">
+                        <div class="show-top">
+                            <span class="live-pill"><span class="tally-dot" aria-hidden="true"></span>Monthly</span>
+                            <span>Since 2025</span>
                         </div>
-                        <p>Complete production management for the Rivals Ascension League tournament series.</p>
-                    </div>
-                </div>
-                
-                <!-- Valorant Projects -->
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
-                        <h3>Titans Challengers Cup</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced & observed their Valorant league matches.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
                         <h3>Wolvesden</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Lead producer and observer for multiple competitive Valorant showcase events, delivering enhanced spectator experiences.</p>
-                    </div>
+                        <p class="show-role">Producer and replays</p>
+                        <p class="show-desc">Wolvesden runs a Valorant tournament every month. I produce the broadcast and handle the replays.</p>
+                        <ul class="tags">
+                            <li class="tag tag-game">Valorant</li>
+                            <li class="tag">Producer</li>
+                            <li class="tag">Replays</li>
+                        </ul>
+                    </article>
                 </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">02 / Experience</p>
+                    <h2>Leagues and tournaments</h2>
+                    <p class="section-lede">Events I've worked on, from community cups to RLCS qualifiers.</p>
+                </header>
+
+                <div class="filters" role="group" aria-label="Filter by game" data-filters></div>
+                <p class="sr-only" aria-live="polite" data-filter-status></p>
+
+                <ul class="exp-grid" data-exp-grid>
+                    <!-- Each card: set data-game to one of the keys in styles.css (game colours) -->
+                    <li class="exp-card reveal" data-game="rainbow-six">
+                        <p class="exp-meta"><span class="exp-game">Rainbow Six Siege</span><span class="exp-year">2025</span></p>
+                        <h3>ELC Series 6 &amp; 7</h3>
+                        <p>League broadcasts across both series.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="marvel-rivals">
+                        <p class="exp-meta"><span class="exp-game">Marvel Rivals</span><span class="exp-year">2025</span></p>
+                        <h3>TVO: Vanguardian</h3>
+                        <p>Broadcasts for the Vanguardian League.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="marvel-rivals">
+                        <p class="exp-meta"><span class="exp-game">Marvel Rivals</span><span class="exp-year">2025</span></p>
+                        <h3>Rivals Ascension</h3>
+                        <p>Production for the Rivals Ascension League tournament series.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
+                        <h3>Titans Challengers Cup</h3>
+                        <p>League matches for the Titans Challengers Cup.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
                         <h3>MVSK Esports</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Lead observer and production consultant for the MVSK Madness Valorant tournament.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
+                        <p>The MVSK Madness tournament, plus production consulting for the organisers.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
                         <h3>Cyber Sharks Esports</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Full production management and observing services for the Cyber Sharks Esports Valorant competition.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
+                        <p>Broadcasts for the Cyber Sharks Esports Valorant competition.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
                         <h3>Ping Spike Series</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Weekly streaming coverage of Ping Spike Series Valorant league matches, delivering consistent broadcast quality.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
+                        <p>Weekly coverage of the Ping Spike Series league matches.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
                         <h3>Rosoideae</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Production services for Rosoideae's competitive Valorant tournament featuring a $150 prize pool.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item valorant">
-                    <div class="portfolio-content">
+                        <p>A Valorant tournament run by Rosoideae, with a $150 prize pool.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="valorant">
+                        <p class="exp-meta"><span class="exp-game">Valorant</span><span class="exp-year">2025</span></p>
                         <h3>Students to Masters 7</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Valorant</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed the community-led Valorant tournament for Mace.</p>
-                    </div>
-                </div>
-                
-                <!-- Apex Legends Projects -->
-                <div class="portfolio-item apex-legends">
-                    <div class="portfolio-content">
+                        <p>A community-run Valorant tournament for Mace.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="apex-legends">
+                        <p class="exp-meta"><span class="exp-game">Apex Legends</span><span class="exp-year">2025</span></p>
                         <h3>Apex Legends Summit</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Apex Legends</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Comprehensive production and observing services for this high-profile battle royale competition.</p>
-                    </div>
-                </div>
-                
-                <!-- Overwatch Projects -->
-                <div class="portfolio-item overwatch">
-                    <div class="portfolio-content">
-                        <h3>Elemental - Faceit</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Overwatch</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Streaming and production services for Elemental's competitive Overwatch matches during Faceit Season 6.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item overwatch">
-                    <div class="portfolio-content">
+                        <p>Broadcasts for the Apex Legends Summit battle royale competition.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="overwatch">
+                        <p class="exp-meta"><span class="exp-game">Overwatch</span><span class="exp-year">2025</span></p>
                         <h3>Annihilation</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Overwatch</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed their Overwatch league matches.</p>
-                    </div>
-                </div>
-                
-                <!-- Rocket League Projects -->
-                <div class="portfolio-item rocket-league">
-                    <div class="portfolio-content">
+                        <p>Overwatch league matches for Annihilation.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="rocket-league">
+                        <p class="exp-meta"><span class="exp-game">Rocket League</span><span class="exp-year">2025</span></p>
                         <h3>Adhoc European Tournament</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Rocket League</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>150 euro prize pool tournament; produced and observed the 4-day tournament for the Spanish broadcast.</p>
-                    </div>
-                </div>
-
-                <div class="portfolio-item rocket-league">
-                    <div class="portfolio-content">
+                        <p>Four days of matches with a €150 prize pool, covered for the Spanish broadcast.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="rocket-league">
+                        <p class="exp-meta"><span class="exp-game">Rocket League</span><span class="exp-year">2025</span></p>
                         <h3>Cryst Esports</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Rocket League</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Weekly streaming and production coverage of Cryst Esports' Rocket League team matches and their RLCS qualifier matches.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item rocket-league">
-                    <div class="portfolio-content">
+                        <p>Weekly coverage of the team's matches, including their RLCS qualifiers.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="rocket-league">
+                        <p class="exp-meta"><span class="exp-game">Rocket League</span><span class="exp-year">2025</span></p>
                         <h3>Nameless Esports</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Rocket League</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced & observed their $100 prize pool Rocket Rush tournament matches.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item rocket-league">
-                    <div class="portfolio-content">
+                        <p>Rocket Rush, a tournament with a $100 prize pool.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="rocket-league">
+                        <p class="exp-meta"><span class="exp-game">Rocket League</span><span class="exp-year">2025</span></p>
                         <h3>Ascend</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">Rocket League</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed their RLCS qualifier matches.</p>
-                    </div>
-                </div>
-                
-                <!-- League of Legends Projects -->
-                <div class="portfolio-item league-of-legends">
-                    <div class="portfolio-content">
+                        <p>Ascend's RLCS qualifier matches.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="rocket-league">
+                        <p class="exp-meta"><span class="exp-game">Rocket League</span><span class="exp-year">2026</span></p>
+                        <h3>AES Esports</h3>
+                        <p>Coverage of AES Esports' RLCS qualifier matches.</p>
+                    </li>
+
+                    <li class="exp-card reveal" data-game="league-of-legends">
+                        <p class="exp-meta"><span class="exp-game">League of Legends</span><span class="exp-year">2025</span></p>
                         <h3>Elegy Esports</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">League of Legends</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed their League of Legends league matches.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item league-of-legends">
-                    <div class="portfolio-content">
+                        <p>League match broadcasts for Elegy Esports.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="league-of-legends">
+                        <p class="exp-meta"><span class="exp-game">League of Legends</span><span class="exp-year">2025</span></p>
                         <h3>League of Friends</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">League of Legends</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Produced and observed their League of Legends league matches.</p>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item league-of-legends">
-                    <div class="portfolio-content">
+                        <p>Coverage of the League of Friends league.</p>
+                    </li>
+                    <li class="exp-card reveal" data-game="league-of-legends">
+                        <p class="exp-meta"><span class="exp-game">League of Legends</span><span class="exp-year">2025</span></p>
                         <h3>LEO Productions</h3>
-                        <div class="portfolio-tags">
-                            <span class="game-tag">League of Legends</span>
-                            <span class="year-tag">2025</span>
-                        </div>
-                        <p>Completed observing work for their League of Legends matches in the Föreningskampen LoL tournament.</p>
-                    </div>
-                </div>
+                        <p>LEO Productions' matches in the Föreningskampen tournament.</p>
+                    </li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <h2>Let's Collaborate</h2>
-            <p class="section-intro">Ready to take your esports production to the next level? I'm here to help</p>
-            
-            <div class="contact-grid">
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <i class="fab fa-twitter"></i>
-                    </div>
-                    <h3>Twitter/X</h3>
-                    <p>@DanBuzzBuzz</p>
-                    <a href="https://twitter.com/DanBuzzBuzz" target="_blank" class="contact-link">Connect on X</a>
-                </div>
-                
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <i class="fab fa-discord"></i>
-                    </div>
-                    <h3>Discord</h3>
-                    <p>danbuzzbuzzbuzz</p>
-                    <p class="response-time">Fast response time</p>
-                </div>
-                
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <i class="far fa-envelope"></i>
-                    </div>
-                    <h3>Email</h3>
-                    <p>danielbee912@gmail.com</p>
-                    <a href="mailto:danielbee912@gmail.com" class="contact-link">Send Email</a>
-                </div>
-                
-                <div class="contact-card">
-                    <div class="contact-icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                    </div>
-                    <h3>Location</h3>
-                    <p>Remote & United Kingdom</p>
-                    <p class="response-time">Available for remote work and UK-based events</p>
-                </div>
-            </div>
-        </div>
-    </section>
+        <section class="section" id="skills">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">03 / Skills</p>
+                    <h2>What I do</h2>
+                </header>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 Daniel Bee (DanBuzzBuzz). All rights reserved.</p>
-                <p>Esports producer and observer available for remote work and in-person events in the United Kingdom.</p>
-                <p class="credit">Site design inspired by <a href="https://oliwiersporny.com/" target="_blank" rel="noopener noreferrer">Oliwier Sporny</a>.</p>
+                <div class="skill-grid">
+                    <article class="skill-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg></span>
+                        <h3>Observing</h3>
+                        <p>I follow the fights that matter and frame them so viewers can see what each player is doing and why.</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-film"/></svg></span>
+                        <h3>Pacing</h3>
+                        <p>Good replays come at the right moment. I time them, and the transitions around them, so a close match feels close on stream.</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></span>
+                        <h3>Production</h3>
+                        <p>From pre-show to sign-off, I run the technical side of the broadcast.</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-headset"/></svg></span>
+                        <h3>Game knowledge</h3>
+                        <p>Seven competitive titles so far. Knowing how each one is played at a high level helps me spot where the next fight will break out.</p>
+                    </article>
+                </div>
             </div>
+        </section>
+
+        <section class="section" id="toolkit">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">04 / Toolkit</p>
+                    <h2>Tools I use</h2>
+                </header>
+
+                <div class="terminal reveal">
+                    <div class="terminal-bar" aria-hidden="true">
+                        <span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span>
+                        <span class="terminal-title">~/toolkit</span>
+                    </div>
+                    <table class="tool-table">
+                        <thead>
+                            <tr><th scope="col">Tool</th><th scope="col">Used for</th><th scope="col">Games</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">OBS Studio <span class="tool-ver">v33</span></th>
+                                <td data-label="Used for">Scenes, switching and streaming</td>
+                                <td data-label="Games">All of them</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">In-game observer tools</th>
+                                <td data-label="Used for">Spectating and replays</td>
+                                <td data-label="Games">Overwatch, Valorant, Rocket League and others</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">BLOB</th>
+                                <td data-label="Used for">External overlays</td>
+                                <td data-label="Games">Valorant</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Elemental Production Tool</th>
+                                <td data-label="Used for">External overlays</td>
+                                <td data-label="Games">Overwatch</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="terminal-prompt" aria-hidden="true">&gt; <span class="cursor"></span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">05 / Contact</p>
+                    <h2>Get in touch</h2>
+                    <p class="section-lede">Running a league or tournament and need someone on production? Message me on Discord or X, or send an email.</p>
+                </header>
+
+                <div class="contact-grid">
+                    <article class="contact-card reveal">
+                        <span class="icon-box"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-discord"/></svg></span>
+                        <h3 class="contact-label">Discord</h3>
+                        <p class="contact-value">danbuzzbuzzbuzz</p>
+                        <p class="contact-note">Quickest way to reach me</p>
+                        <button class="contact-action" type="button" data-copy="danbuzzbuzzbuzz">
+                            <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy username</span>
+                        </button>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="icon-box"><svg class="icon icon-fill" aria-hidden="true"><use href="#i-x"/></svg></span>
+                        <h3 class="contact-label">X</h3>
+                        <p class="contact-value">@DanBuzzBuzz</p>
+                        <a class="contact-action" href="https://x.com/DanBuzzBuzz" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Open profile
+                        </a>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                        <h3 class="contact-label">Email</h3>
+                        <p class="contact-value">danielbee912@gmail.com</p>
+                        <a class="contact-action" href="mailto:danielbee912@gmail.com">
+                            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>Send an email
+                        </a>
+                    </article>
+                    <article class="contact-card reveal">
+                        <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+                        <h3 class="contact-label">Location</h3>
+                        <p class="contact-value">UK and remote</p>
+                        <p class="contact-note">Remote work anywhere, plus in-person events in the UK</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span data-year>2026</span> Daniel Bee (DanBuzzBuzz)</p>
+            <a href="#top">Back to top &uarr;</a>
         </div>
     </footer>
-
-    <script src="script.js"></script>
 </body>
 </html>
